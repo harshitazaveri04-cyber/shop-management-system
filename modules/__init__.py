@@ -1,0 +1,1 @@
+"""KadaiMate application modules."""
